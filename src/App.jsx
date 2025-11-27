@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import { FaEdit, FaTrash } from 'react-icons/fa';
 import './App.css';
 
 
@@ -274,8 +275,13 @@ function Home({
               </div>
 
               <div className="task-actions">
-                <button onClick={() => onEditTask(task.id)}>✎</button>
-                <button onClick={() => onDeleteTask(task.id)}>🗑</button>
+               <button onClick={() => onEditTask(task.id)}>
+  <FaEdit size={16} color="#667eea" />
+</button>
+<button onClick={() => onDeleteTask(task.id)}>
+  <FaTrash size={16} color="#dc3545" />
+</button>
+
               </div>
             </li>
           ))}
